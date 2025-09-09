@@ -1,0 +1,4 @@
+module MultitouchSupportObjC {
+    header "Bridging-Header.h"
+    export *
+}
